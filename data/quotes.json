@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:51:10.031220+00:00",
+  "updated": "2026-12-04T01:23:21.126863+00:00",
   "lastCompletedFriday": "2026-11-27",
   "successful": 62,
   "failed": 0,
@@ -8,7 +8,7 @@
     "ANT": {
       "day": 0.92,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 3.34,
       "weekEnd": "2026-11-27"
@@ -16,7 +16,7 @@
     "SPCX": {
       "day": 1.72,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 4.54,
       "weekEnd": "2026-11-27"
@@ -24,7 +24,7 @@
     "MSFT": {
       "day": 0.23,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 1.72,
       "weekEnd": "2026-11-27"
@@ -32,7 +32,7 @@
     "GOOGL": {
       "day": -2.78,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 3.65,
       "weekEnd": "2026-11-27"
@@ -40,7 +40,7 @@
     "AMZN": {
       "day": -0.0,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 2.96,
       "weekEnd": "2026-11-27"
@@ -48,7 +48,7 @@
     "META": {
       "day": -0.26,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 12.15,
       "weekEnd": "2026-11-27"
@@ -56,7 +56,7 @@
     "ORCL": {
       "day": -1.87,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 5.87,
       "weekEnd": "2026-11-27"
@@ -64,7 +64,7 @@
     "CRWV": {
       "day": 2.12,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 11.74,
       "weekEnd": "2026-11-27"
@@ -72,7 +72,7 @@
     "NBIS": {
       "day": -1.27,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 10.02,
       "weekEnd": "2026-11-27"
@@ -80,7 +80,7 @@
     "IREN": {
       "day": 3.04,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 15.14,
       "weekEnd": "2026-11-27"
@@ -88,7 +88,7 @@
     "APLD": {
       "day": 2.62,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 13.05,
       "weekEnd": "2026-11-27"
@@ -96,7 +96,7 @@
     "NVDA": {
       "day": -3.16,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 19.88,
       "weekEnd": "2026-11-27"
@@ -104,7 +104,7 @@
     "AMD": {
       "day": -1.28,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 0.04,
       "weekEnd": "2026-11-27"
@@ -112,7 +112,7 @@
     "AVGO": {
       "day": -0.44,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 2.61,
       "weekEnd": "2026-11-27"
@@ -120,7 +120,7 @@
     "MRVL": {
       "day": 0.16,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 14.93,
       "weekEnd": "2026-11-27"
@@ -128,7 +128,7 @@
     "QCOM": {
       "day": -2.38,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 19.56,
       "weekEnd": "2026-11-27"
@@ -136,7 +136,7 @@
     "ARM": {
       "day": -3.15,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 12.71,
       "weekEnd": "2026-11-27"
@@ -144,7 +144,7 @@
     "SNPS": {
       "day": -1.97,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 6.03,
       "weekEnd": "2026-11-27"
@@ -152,7 +152,7 @@
     "CDNS": {
       "day": -1.61,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 7.93,
       "weekEnd": "2026-11-27"
@@ -160,7 +160,7 @@
     "TSM": {
       "day": -2.04,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 10.87,
       "weekEnd": "2026-11-27"
@@ -168,15 +168,15 @@
     "INTC": {
       "day": -3.26,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 11.93,
       "weekEnd": "2026-11-27"
     },
     "000660.KS": {
-      "day": 3.56,
-      "dayDate": "2026-12-03",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "day": 6.13,
+      "dayDate": "2026-12-04",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": -0.27,
       "weekEnd": "2026-11-27"
@@ -184,23 +184,23 @@
     "MU": {
       "day": -1.65,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 8.82,
       "weekEnd": "2026-11-27"
     },
     "005930.KS": {
-      "day": 2.81,
-      "dayDate": "2026-12-03",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "day": 3.98,
+      "dayDate": "2026-12-04",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": -2.18,
       "weekEnd": "2026-11-27"
     },
     "SNDK": {
-      "day": -2.71,
-      "dayDate": "2026-11-19",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "day": -4.05,
+      "dayDate": "2026-12-02",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 7.72,
       "weekEnd": "2026-11-27"
@@ -208,7 +208,7 @@
     "ASML": {
       "day": -1.58,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 4.71,
       "weekEnd": "2026-11-27"
@@ -216,7 +216,7 @@
     "AMAT": {
       "day": -4.15,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 6.41,
       "weekEnd": "2026-11-27"
@@ -224,7 +224,7 @@
     "LRCX": {
       "day": -3.88,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 5.14,
       "weekEnd": "2026-11-27"
@@ -232,39 +232,39 @@
     "KLAC": {
       "day": -3.73,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 11.03,
       "weekEnd": "2026-11-27"
     },
     "8035.T": {
-      "day": 4.48,
-      "dayDate": "2026-12-03",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "day": 0.05,
+      "dayDate": "2026-12-04",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": -1.07,
       "weekEnd": "2026-11-27"
     },
     "ASM.AS": {
-      "day": 1.41,
-      "dayDate": "2026-12-03",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "day": -0.09,
+      "dayDate": "2026-12-02",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": -3.28,
       "weekEnd": "2026-11-27"
     },
     "BESI.AS": {
-      "day": 0.35,
-      "dayDate": "2026-12-03",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "day": -1.26,
+      "dayDate": "2026-12-02",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": -1.61,
       "weekEnd": "2026-11-27"
     },
     "6857.T": {
-      "day": 6.53,
-      "dayDate": "2026-12-03",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "day": 3.87,
+      "dayDate": "2026-12-04",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 9.61,
       "weekEnd": "2026-11-27"
@@ -272,7 +272,7 @@
     "ALAB": {
       "day": -8.3,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 14.69,
       "weekEnd": "2026-11-27"
@@ -280,15 +280,15 @@
     "CRDO": {
       "day": -3.42,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 15.73,
       "weekEnd": "2026-11-27"
     },
     "IFX.DE": {
-      "day": 1.19,
-      "dayDate": "2026-12-03",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "day": 0.78,
+      "dayDate": "2026-12-02",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": -4.29,
       "weekEnd": "2026-11-27"
@@ -296,7 +296,7 @@
     "MPWR": {
       "day": -3.8,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 10.77,
       "weekEnd": "2026-11-27"
@@ -304,15 +304,15 @@
     "VRT": {
       "day": 0.16,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 7.5,
       "weekEnd": "2026-11-27"
     },
     "SU.PA": {
-      "day": 0.52,
-      "dayDate": "2026-12-03",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "day": 1.19,
+      "dayDate": "2026-12-02",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": -2.8,
       "weekEnd": "2026-11-27"
@@ -320,7 +320,7 @@
     "ETN": {
       "day": 0.21,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 4.69,
       "weekEnd": "2026-11-27"
@@ -328,7 +328,7 @@
     "DELL": {
       "day": 1.17,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 14.01,
       "weekEnd": "2026-11-27"
@@ -336,7 +336,7 @@
     "SMCI": {
       "day": -0.2,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 9.75,
       "weekEnd": "2026-11-27"
@@ -344,7 +344,7 @@
     "CLS": {
       "day": -0.18,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 0.71,
       "weekEnd": "2026-11-27"
@@ -352,7 +352,7 @@
     "EQIX": {
       "day": 0.02,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 1.72,
       "weekEnd": "2026-11-27"
@@ -360,7 +360,7 @@
     "DLR": {
       "day": 0.78,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 2.89,
       "weekEnd": "2026-11-27"
@@ -368,7 +368,7 @@
     "ANET": {
       "day": 1.62,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 4.24,
       "weekEnd": "2026-11-27"
@@ -376,7 +376,7 @@
     "COHR": {
       "day": -1.96,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 19.53,
       "weekEnd": "2026-11-27"
@@ -384,7 +384,7 @@
     "LITE": {
       "day": 1.2,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 11.74,
       "weekEnd": "2026-11-27"
@@ -392,7 +392,7 @@
     "CIEN": {
       "day": -1.61,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 9.48,
       "weekEnd": "2026-11-27"
@@ -400,7 +400,7 @@
     "GLW": {
       "day": -2.06,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 11.34,
       "weekEnd": "2026-11-27"
@@ -408,7 +408,7 @@
     "APH": {
       "day": -2.33,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 7.77,
       "weekEnd": "2026-11-27"
@@ -416,7 +416,7 @@
     "CEG": {
       "day": 3.04,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 0.29,
       "weekEnd": "2026-11-27"
@@ -424,7 +424,7 @@
     "VST": {
       "day": 2.39,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 6.42,
       "weekEnd": "2026-11-27"
@@ -432,7 +432,7 @@
     "OKLO": {
       "day": -1.65,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 5.04,
       "weekEnd": "2026-11-27"
@@ -440,7 +440,7 @@
     "SMR": {
       "day": -0.26,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 3.57,
       "weekEnd": "2026-11-27"
@@ -448,7 +448,7 @@
     "CCJ": {
       "day": 1.04,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 10.29,
       "weekEnd": "2026-11-27"
@@ -456,15 +456,15 @@
     "GEV": {
       "day": 2.06,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 5.14,
       "weekEnd": "2026-11-27"
     },
     "ENR.DE": {
-      "day": 2.8,
-      "dayDate": "2026-12-03",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "day": 2.0,
+      "dayDate": "2026-12-02",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 0.73,
       "weekEnd": "2026-11-27"
@@ -472,7 +472,7 @@
     "CAT": {
       "day": -0.65,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 10.05,
       "weekEnd": "2026-11-27"
@@ -480,7 +480,7 @@
     "BE": {
       "day": -0.63,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 14.49,
       "weekEnd": "2026-11-27"
@@ -488,15 +488,15 @@
     "PWR": {
       "day": 4.19,
       "dayDate": "2026-12-02",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 3.86,
       "weekEnd": "2026-11-27"
     },
     "PRY.MI": {
-      "day": 1.86,
-      "dayDate": "2026-12-03",
-      "updated": "2026-12-03T09:51:10.031220+00:00",
+      "day": -0.05,
+      "dayDate": "2026-12-02",
+      "updated": "2026-12-04T01:23:21.126863+00:00",
       "source": "Yahoo Finance (yfinance)",
       "week": 0.65,
       "weekEnd": "2026-11-27"
